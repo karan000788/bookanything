@@ -1,0 +1,23 @@
+@"
+# Secrets & local env
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env.local
+
+# Python
+backend/.venv/
+**/__pycache__/
+**/*.py[cod]
+.pytest_cache/
+
+# Local data
+backend/data/*.csv
+
+# Node & Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/tsconfig.tsbuildinfo
+node_modules/
+"@ | Out-File -FilePath .gitignore -Encoding utf8
